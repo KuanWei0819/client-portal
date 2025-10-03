@@ -1,0 +1,29 @@
+{
+  "name": "client-portal-sync-service",
+  "version": "1.0.0",
+  "description": "NetSuite data synchronization service for client portal",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "sync": "node src/sync.js",
+    "sync:customers": "node src/sync.js --type=customers",
+    "sync:orders": "node src/sync.js --type=orders",
+    "sync:full": "node src/sync.js --type=full"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "pg": "^8.11.3",
+    "node-fetch": "^2.7.0",
+    "oauth-1.0a": "^2.2.6",
+    "crypto": "^1.0.1",
+    "node-cron": "^3.0.3",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "keywords": ["netsuite", "sync", "oauth", "client-portal"],
+  "author": "Your Name",
+  "license": "MIT"
+}
